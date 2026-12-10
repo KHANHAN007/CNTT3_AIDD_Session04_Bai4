@@ -1,8 +1,5 @@
 # Bài 4: Không tin lời "đã xong"
 
-Họ tên: chờ người nộp xác nhận
-Lớp: CNTT3
-
 ## Tình huống
 
 Bạn giao cho agent việc: thêm lệnh `next` vào app Todo. Hợp đồng của lệnh:
